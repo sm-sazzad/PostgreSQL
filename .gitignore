@@ -1,0 +1,40 @@
+# Editor & IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating System junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+tmp/
+
+# Local PostgreSQL dumps, backups & exported practice data
+# (Prevent accidentally committing real databases or CSV exports)
+*.dump
+*.backup
+*_backup.sql
+schema_only.sql
+*.csv
+pgdata/
+
+# Optional Node / package caches (if tooling is added later)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Note: index.html, favicon.svg, README.md, and .gitignore stay tracked.
